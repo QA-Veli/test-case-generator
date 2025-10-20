@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
         loadingDiv.style.display = 'block';
 
         try {
-            const response = await fetch('http://localhost:3000/generate', {
+            const response = await fetch('/generate', {
                 method: 'POST',
                 body: formData
             });
